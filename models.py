@@ -26,7 +26,7 @@ class Task:
         return (None if self.start_time is None else
                 self.start_time - self.arrival_time + self.retry_wait)
 
-
+#this will be a abstract version of a real server 
 @dataclass
 class Server:
     server_id: int
