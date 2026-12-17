@@ -113,6 +113,8 @@ class Simulation:
         try:
             yield self.env.timeout(task.duration)
         except simpy.Interrupt:
+         # The failure handler owns resource release and requeueing. so it must return 
+
             return
         server.release(task, self.env.now)
         self.processes.pop(task.task_id)
