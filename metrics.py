@@ -20,7 +20,7 @@ def calculate_metrics(sim: Simulation) -> dict:
             avg=np.dot(history[column], dt) / duration 
             return float(avg) 
         else:
-            return 0
+            return (0.0)
     return {
         'algorithm': sim.config.algorithm, 'autoscaling': sim.config.autoscaling,
         'duration': duration, 'average_waiting_time': float(tasks.waiting_time.mean()),
@@ -28,10 +28,11 @@ def calculate_metrics(sim: Simulation) -> dict:
         'average_response_time': float(responses.mean()) if not responses.empty else None,
         'maximum_waiting_time': float(tasks.waiting_time.max()),
         'completed_tasks': sim.completed, 'failed_tasks': sim.failed,
-        'throughput': sim.completed / duration if duration else 0,
+        'throughput': sim.completed / duration if duration else 0.0,
         'average_cpu_utilization': average('cpu_utilization'),
         'average_ram_utilization': average('ram_utilization'),
         'maximum_queue_length': int(history.queue_length.max()),
         'average_queue_length': average('queue_length'),
         'autoscaling_actions': len(sim.autoscaler.actions),
-        'average_active_servers': average('active_servers')}
+        'average_active_servers': average('active_servers')
+    }
