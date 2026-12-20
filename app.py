@@ -13,8 +13,13 @@ from analysis.experiments import compare_algorithms, compare_autoscaling
 from analysis.visualization import comparison_plot, timeline_plot
 from incident_dashboard import show_incident
 
-st.set_page_config(page_title='ClusterWalk V4.1', page_icon='☁️', layout='wide')
-st.title('ClusterWalk V4.1')
+st.set_page_config(
+    page_title='CloudClusterLab',
+    page_icon='☁️',
+    layout='wide'
+)
+
+st.title('CloudClusterLab')
 st.subheader('Cloud scheduling, autoscaling and incident replay')
 st.write('Explore how five simple server selection algorithms handle the same workload. '
          'Tasks share CPU and RAM capacity. Explore queue ordering and server failures.')
