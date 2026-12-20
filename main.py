@@ -1,4 +1,4 @@
-"""Command-line entry point ,  run comparisons and save actual results."""
+"""Command-line entry point ,  you can run comparisons and save actual results."""
 import argparse
 from pathlib import Path
 from simulator import SimulationConfig
@@ -7,7 +7,9 @@ from analysis.experiments import export_experiments
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description='ClusterWalk experiment runner')
+    parser = argparse.ArgumentParser(
+    description='CloudClusterLab experiment runner'
+)
     parser.add_argument('--tasks', type=int, default=300)
     parser.add_argument('--servers', type=int, default=5)
     parser.add_argument('--arrival-rate', type=float, default=1.0)
