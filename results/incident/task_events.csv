@@ -1,0 +1,495 @@
+time,event,task_id,server_id,algorithm
+2.4042086039659947,arrival,0.0,,Random
+2.4042086039659947,start,0.0,4.0,Random
+4.740398259790448,arrival,1.0,,Random
+4.740398259790448,start,1.0,0.0,Random
+5.0,server_failure,,0.0,Random
+5.0,requeue,1.0,0.0,Random
+5.0,start,1.0,1.0,Random
+7.125159259664702,arrival,2.0,,Random
+7.125159259664702,start,2.0,3.0,Random
+7.404953549516286,arrival,3.0,,Random
+7.404953549516286,start,3.0,2.0,Random
+7.491390949214662,arrival,4.0,,Random
+7.491390949214662,start,4.0,2.0,Random
+8.944051464920813,arrival,5.0,,Random
+10.354012159178387,arrival,6.0,,Random
+10.354012159178387,start,6.0,2.0,Random
+13.398815568676131,complete,2.0,3.0,Random
+13.445516472418426,complete,1.0,1.0,Random
+13.478308115727884,arrival,7.0,,Random
+13.557602312911394,arrival,8.0,,Random
+14.604163159454558,arrival,9.0,,Random
+14.604163159454558,start,9.0,4.0,Random
+14.61825042081412,arrival,10.0,,Random
+14.83605514641891,arrival,11.0,,Random
+15.0,server_repair,,0.0,Random
+15.0,start,5.0,0.0,Random
+15.182320616995673,arrival,12.0,,Random
+15.182320616995673,start,12.0,3.0,Random
+15.259699581913654,arrival,13.0,,Random
+15.259699581913654,start,13.0,1.0,Random
+15.50601671444597,arrival,14.0,,Random
+15.536771365211216,arrival,15.0,,Random
+15.555086818689254,arrival,16.0,,Random
+15.618122659115732,arrival,17.0,,Random
+15.798362514189764,arrival,18.0,,Random
+15.880959580137462,arrival,19.0,,Random
+17.11341266422749,complete,3.0,2.0,Random
+17.128345529951087,arrival,20.0,,Random
+17.351921902163408,arrival,21.0,,Random
+18.014325393176517,complete,0.0,4.0,Random
+18.10241185576288,complete,6.0,2.0,Random
+18.10241185576288,start,7.0,2.0,Random
+18.10241185576288,start,8.0,4.0,Random
+18.10241185576288,start,14.0,0.0,Random
+18.10241185576288,start,18.0,0.0,Random
+19.18989216630787,arrival,22.0,,Random
+19.529158885404787,complete,4.0,2.0,Random
+20.0,scale_up,,6.0,Random
+20.281192962766276,complete,9.0,4.0,Random
+20.41697802952213,arrival,23.0,,Random
+21.07277418348513,arrival,24.0,,Random
+21.489860889796947,arrival,25.0,,Random
+21.943180579095213,arrival,26.0,,Random
+22.020257726150867,arrival,27.0,,Random
+22.19988998052542,arrival,28.0,,Random
+22.88521043212967,arrival,29.0,,Random
+23.0,server_ready,,6.0,Random
+23.0,start,10.0,6.0,Random
+23.0,start,15.0,4.0,Random
+23.0,start,24.0,2.0,Random
+23.476772738194562,complete,14.0,0.0,Random
+25.56234910292581,complete,8.0,4.0,Random
+25.56234910292581,start,11.0,4.0,Random
+25.56234910292581,start,26.0,6.0,Random
+25.749813032514226,complete,18.0,0.0,Random
+25.749813032514226,start,27.0,0.0,Random
+26.08459393334838,complete,13.0,1.0,Random
+27.088347237012066,complete,10.0,6.0,Random
+27.088347237012066,start,16.0,6.0,Random
+27.088347237012066,start,17.0,1.0,Random
+28.551068989259285,complete,12.0,3.0,Random
+28.551068989259285,start,19.0,3.0,Random
+28.99213835269405,complete,5.0,0.0,Random
+28.99213835269405,start,20.0,0.0,Random
+30.0,scale_up,,8.0,Random
+30.830387361821927,complete,27.0,0.0,Random
+31.566024141818257,complete,26.0,6.0,Random
+31.759584145724503,complete,7.0,2.0,Random
+31.759584145724503,start,21.0,2.0,Random
+32.65315447371759,complete,15.0,4.0,Random
+33.0,server_ready,,8.0,Random
+33.0,start,22.0,8.0,Random
+36.40677850927696,complete,24.0,2.0,Random
+37.540559382030196,complete,11.0,4.0,Random
+37.540559382030196,start,23.0,4.0,Random
+37.73130004490802,complete,17.0,1.0,Random
+37.73130004490802,start,29.0,1.0,Random
+37.79167766004763,complete,19.0,3.0,Random
+37.89448207738968,complete,20.0,0.0,Random
+37.89448207738968,start,25.0,0.0,Random
+38.566857976108594,complete,21.0,2.0,Random
+38.566857976108594,start,28.0,2.0,Random
+40.26833352600437,complete,16.0,6.0,Random
+40.376606704263956,complete,22.0,8.0,Random
+46.771124414670524,complete,25.0,0.0,Random
+47.74383734614838,complete,29.0,1.0,Random
+48.10938473912525,complete,28.0,2.0,Random
+49.483557558752935,complete,23.0,4.0,Random
+2.4042086039659947,arrival,0.0,,Round Robin
+2.4042086039659947,start,0.0,0.0,Round Robin
+4.740398259790448,arrival,1.0,,Round Robin
+4.740398259790448,start,1.0,1.0,Round Robin
+5.0,server_failure,,0.0,Round Robin
+5.0,requeue,0.0,0.0,Round Robin
+5.0,start,0.0,2.0,Round Robin
+7.125159259664702,arrival,2.0,,Round Robin
+7.125159259664702,start,2.0,3.0,Round Robin
+7.404953549516286,arrival,3.0,,Round Robin
+7.404953549516286,start,3.0,4.0,Round Robin
+7.491390949214662,arrival,4.0,,Round Robin
+7.491390949214662,start,4.0,1.0,Round Robin
+8.944051464920813,arrival,5.0,,Round Robin
+8.944051464920813,start,5.0,4.0,Round Robin
+10.354012159178387,arrival,6.0,,Round Robin
+13.185914732208873,complete,1.0,1.0,Round Robin
+13.398815568676131,complete,2.0,3.0,Round Robin
+13.398815568676131,start,6.0,3.0,Round Robin
+13.478308115727884,arrival,7.0,,Round Robin
+13.557602312911394,arrival,8.0,,Round Robin
+14.604163159454558,arrival,9.0,,Round Robin
+14.604163159454558,start,9.0,2.0,Round Robin
+14.61825042081412,arrival,10.0,,Round Robin
+14.83605514641891,arrival,11.0,,Round Robin
+15.0,server_repair,,0.0,Round Robin
+15.0,start,7.0,0.0,Round Robin
+15.182320616995673,arrival,12.0,,Round Robin
+15.259699581913654,arrival,13.0,,Round Robin
+15.50601671444597,arrival,14.0,,Round Robin
+15.50601671444597,start,14.0,1.0,Round Robin
+15.536771365211216,arrival,15.0,,Round Robin
+15.555086818689254,arrival,16.0,,Round Robin
+15.618122659115732,arrival,17.0,,Round Robin
+15.798362514189764,arrival,18.0,,Round Robin
+15.798362514189764,start,18.0,0.0,Round Robin
+15.880959580137462,arrival,19.0,,Round Robin
+17.11341266422749,complete,3.0,4.0,Round Robin
+17.128345529951087,arrival,20.0,,Round Robin
+17.351921902163408,arrival,21.0,,Round Robin
+19.18989216630787,arrival,22.0,,Round Robin
+19.529158885404787,complete,4.0,1.0,Round Robin
+20.0,scale_up,,6.0,Round Robin
+20.281192962766276,complete,9.0,2.0,Round Robin
+20.41697802952213,arrival,23.0,,Round Robin
+20.610116789210522,complete,0.0,2.0,Round Robin
+20.610116789210522,start,8.0,2.0,Round Robin
+20.610116789210522,start,12.0,4.0,Round Robin
+20.610116789210522,start,15.0,2.0,Round Robin
+20.88037759687765,complete,14.0,1.0,Round Robin
+21.07277418348513,arrival,24.0,,Round Robin
+21.147215265260623,complete,6.0,3.0,Round Robin
+21.489860889796947,arrival,25.0,,Round Robin
+21.943180579095213,arrival,26.0,,Round Robin
+22.020257726150867,arrival,27.0,,Round Robin
+22.19988998052542,arrival,28.0,,Round Robin
+22.88521043212967,arrival,29.0,,Round Robin
+22.93618981761486,complete,5.0,4.0,Round Robin
+22.93618981761486,start,10.0,4.0,Round Robin
+22.93618981761486,start,13.0,1.0,Round Robin
+22.93618981761486,start,17.0,3.0,Round Robin
+23.0,server_ready,,6.0,Round Robin
+23.0,start,11.0,6.0,Round Robin
+23.0,start,24.0,6.0,Round Robin
+23.44576369094111,complete,18.0,0.0,Round Robin
+23.44576369094111,start,27.0,0.0,Round Robin
+27.024537054626926,complete,10.0,4.0,Round Robin
+27.024537054626926,start,16.0,4.0,Round Robin
+28.070054036373453,complete,8.0,2.0,Round Robin
+28.070054036373453,start,19.0,2.0,Round Robin
+28.52633802024881,complete,27.0,0.0,Round Robin
+28.657172289961622,complete,7.0,0.0,Round Robin
+28.657172289961622,start,20.0,0.0,Round Robin
+28.657172289961622,start,26.0,0.0,Round Robin
+30.0,scale_up,,8.0,Round Robin
+30.263271262928114,complete,15.0,2.0,Round Robin
+30.263271262928114,start,29.0,2.0,Round Robin
+33.0,server_ready,,8.0,Round Robin
+33.0,start,21.0,8.0,Round Robin
+33.57914262551081,complete,17.0,3.0,Round Robin
+33.76108416904958,complete,13.0,1.0,Round Robin
+33.97886516147413,complete,12.0,4.0,Round Robin
+34.66084732885407,complete,26.0,0.0,Round Robin
+34.97821027910439,complete,11.0,6.0,Round Robin
+34.97821027910439,start,22.0,6.0,Round Robin
+36.40677850927696,complete,24.0,6.0,Round Robin
+37.3106627071618,complete,19.0,2.0,Round Robin
+37.559516014657255,complete,20.0,0.0,Round Robin
+37.559516014657255,start,23.0,0.0,Round Robin
+39.80727383038409,complete,21.0,8.0,Round Robin
+39.80727383038409,start,25.0,8.0,Round Robin
+40.20452334361923,complete,16.0,4.0,Round Robin
+40.20452334361923,start,28.0,4.0,Round Robin
+40.27580856416848,complete,29.0,2.0,Round Robin
+42.354816983368345,complete,22.0,6.0,Round Robin
+48.68391616766493,complete,25.0,8.0,Round Robin
+49.502514191379994,complete,23.0,0.0,Round Robin
+49.74705010663588,complete,28.0,4.0,Round Robin
+2.4042086039659947,arrival,0.0,,Least Loaded
+2.4042086039659947,start,0.0,0.0,Least Loaded
+4.740398259790448,arrival,1.0,,Least Loaded
+4.740398259790448,start,1.0,1.0,Least Loaded
+5.0,server_failure,,0.0,Least Loaded
+5.0,requeue,0.0,0.0,Least Loaded
+5.0,start,0.0,2.0,Least Loaded
+7.125159259664702,arrival,2.0,,Least Loaded
+7.125159259664702,start,2.0,3.0,Least Loaded
+7.404953549516286,arrival,3.0,,Least Loaded
+7.404953549516286,start,3.0,4.0,Least Loaded
+7.491390949214662,arrival,4.0,,Least Loaded
+7.491390949214662,start,4.0,3.0,Least Loaded
+8.944051464920813,arrival,5.0,,Least Loaded
+8.944051464920813,start,5.0,4.0,Least Loaded
+10.354012159178387,arrival,6.0,,Least Loaded
+13.185914732208873,complete,1.0,1.0,Least Loaded
+13.185914732208873,start,6.0,1.0,Least Loaded
+13.398815568676131,complete,2.0,3.0,Least Loaded
+13.478308115727884,arrival,7.0,,Least Loaded
+13.557602312911394,arrival,8.0,,Least Loaded
+14.604163159454558,arrival,9.0,,Least Loaded
+14.604163159454558,start,9.0,2.0,Least Loaded
+14.61825042081412,arrival,10.0,,Least Loaded
+14.83605514641891,arrival,11.0,,Least Loaded
+15.0,server_repair,,0.0,Least Loaded
+15.0,start,7.0,0.0,Least Loaded
+15.182320616995673,arrival,12.0,,Least Loaded
+15.259699581913654,arrival,13.0,,Least Loaded
+15.50601671444597,arrival,14.0,,Least Loaded
+15.50601671444597,start,14.0,3.0,Least Loaded
+15.536771365211216,arrival,15.0,,Least Loaded
+15.555086818689254,arrival,16.0,,Least Loaded
+15.618122659115732,arrival,17.0,,Least Loaded
+15.798362514189764,arrival,18.0,,Least Loaded
+15.798362514189764,start,18.0,0.0,Least Loaded
+15.880959580137462,arrival,19.0,,Least Loaded
+17.11341266422749,complete,3.0,4.0,Least Loaded
+17.128345529951087,arrival,20.0,,Least Loaded
+17.351921902163408,arrival,21.0,,Least Loaded
+19.18989216630787,arrival,22.0,,Least Loaded
+19.529158885404787,complete,4.0,3.0,Least Loaded
+20.0,scale_up,,6.0,Least Loaded
+20.281192962766276,complete,9.0,2.0,Least Loaded
+20.41697802952213,arrival,23.0,,Least Loaded
+20.610116789210522,complete,0.0,2.0,Least Loaded
+20.610116789210522,start,8.0,2.0,Least Loaded
+20.610116789210522,start,12.0,2.0,Least Loaded
+20.610116789210522,start,15.0,4.0,Least Loaded
+20.88037759687765,complete,14.0,3.0,Least Loaded
+20.934314428793364,complete,6.0,1.0,Least Loaded
+21.07277418348513,arrival,24.0,,Least Loaded
+21.489860889796947,arrival,25.0,,Least Loaded
+21.943180579095213,arrival,26.0,,Least Loaded
+22.020257726150867,arrival,27.0,,Least Loaded
+22.19988998052542,arrival,28.0,,Least Loaded
+22.88521043212967,arrival,29.0,,Least Loaded
+22.93618981761486,complete,5.0,4.0,Least Loaded
+22.93618981761486,start,10.0,4.0,Least Loaded
+22.93618981761486,start,13.0,1.0,Least Loaded
+22.93618981761486,start,17.0,3.0,Least Loaded
+23.0,server_ready,,6.0,Least Loaded
+23.0,start,11.0,6.0,Least Loaded
+23.0,start,24.0,6.0,Least Loaded
+23.44576369094111,complete,18.0,0.0,Least Loaded
+23.44576369094111,start,27.0,0.0,Least Loaded
+27.024537054626926,complete,10.0,4.0,Least Loaded
+27.024537054626926,start,16.0,4.0,Least Loaded
+28.070054036373453,complete,8.0,2.0,Least Loaded
+28.070054036373453,start,19.0,2.0,Least Loaded
+28.52633802024881,complete,27.0,0.0,Least Loaded
+28.657172289961622,complete,7.0,0.0,Least Loaded
+28.657172289961622,start,20.0,0.0,Least Loaded
+28.657172289961622,start,26.0,0.0,Least Loaded
+30.0,scale_up,,8.0,Least Loaded
+30.263271262928114,complete,15.0,4.0,Least Loaded
+33.0,server_ready,,8.0,Least Loaded
+33.0,start,21.0,8.0,Least Loaded
+33.57914262551081,complete,17.0,3.0,Least Loaded
+33.57914262551081,start,29.0,3.0,Least Loaded
+33.76108416904958,complete,13.0,1.0,Least Loaded
+33.97886516147413,complete,12.0,2.0,Least Loaded
+34.66084732885407,complete,26.0,0.0,Least Loaded
+34.97821027910439,complete,11.0,6.0,Least Loaded
+34.97821027910439,start,22.0,6.0,Least Loaded
+36.40677850927696,complete,24.0,6.0,Least Loaded
+37.3106627071618,complete,19.0,2.0,Least Loaded
+37.3106627071618,start,23.0,2.0,Least Loaded
+37.559516014657255,complete,20.0,0.0,Least Loaded
+37.559516014657255,start,25.0,0.0,Least Loaded
+39.80727383038409,complete,21.0,8.0,Least Loaded
+39.80727383038409,start,28.0,8.0,Least Loaded
+40.20452334361923,complete,16.0,4.0,Least Loaded
+42.354816983368345,complete,22.0,6.0,Least Loaded
+43.591679926751176,complete,29.0,3.0,Least Loaded
+46.436158351938104,complete,25.0,0.0,Least Loaded
+49.253660883884535,complete,23.0,2.0,Least Loaded
+49.349800593400744,complete,28.0,8.0,Least Loaded
+2.4042086039659947,arrival,0.0,,First Fit
+2.4042086039659947,start,0.0,0.0,First Fit
+4.740398259790448,arrival,1.0,,First Fit
+4.740398259790448,start,1.0,0.0,First Fit
+5.0,server_failure,,0.0,First Fit
+5.0,requeue,0.0,0.0,First Fit
+5.0,requeue,1.0,0.0,First Fit
+5.0,start,0.0,2.0,First Fit
+5.0,start,1.0,1.0,First Fit
+7.125159259664702,arrival,2.0,,First Fit
+7.125159259664702,start,2.0,1.0,First Fit
+7.404953549516286,arrival,3.0,,First Fit
+7.404953549516286,start,3.0,2.0,First Fit
+7.491390949214662,arrival,4.0,,First Fit
+7.491390949214662,start,4.0,3.0,First Fit
+8.944051464920813,arrival,5.0,,First Fit
+8.944051464920813,start,5.0,4.0,First Fit
+10.354012159178387,arrival,6.0,,First Fit
+13.398815568676131,complete,2.0,1.0,First Fit
+13.445516472418426,complete,1.0,1.0,First Fit
+13.445516472418426,start,6.0,1.0,First Fit
+13.478308115727884,arrival,7.0,,First Fit
+13.557602312911394,arrival,8.0,,First Fit
+14.604163159454558,arrival,9.0,,First Fit
+14.604163159454558,start,9.0,4.0,First Fit
+14.61825042081412,arrival,10.0,,First Fit
+14.83605514641891,arrival,11.0,,First Fit
+15.0,server_repair,,0.0,First Fit
+15.0,start,7.0,0.0,First Fit
+15.182320616995673,arrival,12.0,,First Fit
+15.259699581913654,arrival,13.0,,First Fit
+15.50601671444597,arrival,14.0,,First Fit
+15.50601671444597,start,14.0,0.0,First Fit
+15.536771365211216,arrival,15.0,,First Fit
+15.555086818689254,arrival,16.0,,First Fit
+15.618122659115732,arrival,17.0,,First Fit
+15.798362514189764,arrival,18.0,,First Fit
+15.798362514189764,start,18.0,3.0,First Fit
+15.880959580137462,arrival,19.0,,First Fit
+17.11341266422749,complete,3.0,2.0,First Fit
+17.128345529951087,arrival,20.0,,First Fit
+17.351921902163408,arrival,21.0,,First Fit
+19.18989216630787,arrival,22.0,,First Fit
+19.529158885404787,complete,4.0,3.0,First Fit
+20.0,scale_up,,6.0,First Fit
+20.281192962766276,complete,9.0,4.0,First Fit
+20.41697802952213,arrival,23.0,,First Fit
+20.610116789210522,complete,0.0,2.0,First Fit
+20.610116789210522,start,8.0,2.0,First Fit
+20.610116789210522,start,12.0,2.0,First Fit
+20.610116789210522,start,15.0,4.0,First Fit
+20.88037759687765,complete,14.0,0.0,First Fit
+21.07277418348513,arrival,24.0,,First Fit
+21.193916169002918,complete,6.0,1.0,First Fit
+21.489860889796947,arrival,25.0,,First Fit
+21.943180579095213,arrival,26.0,,First Fit
+22.020257726150867,arrival,27.0,,First Fit
+22.19988998052542,arrival,28.0,,First Fit
+22.88521043212967,arrival,29.0,,First Fit
+22.93618981761486,complete,5.0,4.0,First Fit
+22.93618981761486,start,10.0,4.0,First Fit
+22.93618981761486,start,13.0,1.0,First Fit
+22.93618981761486,start,24.0,0.0,First Fit
+23.0,server_ready,,6.0,First Fit
+23.0,start,11.0,6.0,First Fit
+23.0,start,27.0,3.0,First Fit
+23.44576369094111,complete,18.0,3.0,First Fit
+27.024537054626926,complete,10.0,4.0,First Fit
+27.024537054626926,start,16.0,4.0,First Fit
+28.070054036373453,complete,8.0,2.0,First Fit
+28.070054036373453,start,17.0,2.0,First Fit
+28.0805743293077,complete,27.0,3.0,First Fit
+28.0805743293077,start,19.0,3.0,First Fit
+28.657172289961622,complete,7.0,0.0,First Fit
+28.657172289961622,start,20.0,0.0,First Fit
+30.0,scale_up,,8.0,First Fit
+30.263271262928114,complete,15.0,4.0,First Fit
+30.263271262928114,start,26.0,4.0,First Fit
+33.0,server_ready,,8.0,First Fit
+33.0,start,21.0,8.0,First Fit
+33.76108416904958,complete,13.0,1.0,First Fit
+33.76108416904958,start,29.0,1.0,First Fit
+33.97886516147413,complete,12.0,2.0,First Fit
+34.97821027910439,complete,11.0,6.0,First Fit
+34.97821027910439,start,22.0,6.0,First Fit
+36.26694630182056,complete,26.0,4.0,First Fit
+36.34296832689182,complete,24.0,0.0,First Fit
+37.32118300009605,complete,19.0,3.0,First Fit
+37.559516014657255,complete,20.0,0.0,First Fit
+37.559516014657255,start,23.0,0.0,First Fit
+38.7130068442694,complete,17.0,2.0,First Fit
+38.7130068442694,start,25.0,2.0,First Fit
+39.80727383038409,complete,21.0,8.0,First Fit
+39.80727383038409,start,28.0,8.0,First Fit
+40.20452334361923,complete,16.0,4.0,First Fit
+42.354816983368345,complete,22.0,6.0,First Fit
+43.773621470289946,complete,29.0,1.0,First Fit
+47.58964918155024,complete,25.0,2.0,First Fit
+49.349800593400744,complete,28.0,8.0,First Fit
+49.502514191379994,complete,23.0,0.0,First Fit
+2.4042086039659947,arrival,0.0,,Best Fit
+2.4042086039659947,start,0.0,0.0,Best Fit
+4.740398259790448,arrival,1.0,,Best Fit
+4.740398259790448,start,1.0,0.0,Best Fit
+5.0,server_failure,,0.0,Best Fit
+5.0,requeue,0.0,0.0,Best Fit
+5.0,requeue,1.0,0.0,Best Fit
+5.0,start,0.0,2.0,Best Fit
+5.0,start,1.0,2.0,Best Fit
+7.125159259664702,arrival,2.0,,Best Fit
+7.125159259664702,start,2.0,1.0,Best Fit
+7.404953549516286,arrival,3.0,,Best Fit
+7.404953549516286,start,3.0,1.0,Best Fit
+7.491390949214662,arrival,4.0,,Best Fit
+7.491390949214662,start,4.0,3.0,Best Fit
+8.944051464920813,arrival,5.0,,Best Fit
+8.944051464920813,start,5.0,4.0,Best Fit
+10.354012159178387,arrival,6.0,,Best Fit
+13.398815568676131,complete,2.0,1.0,Best Fit
+13.445516472418426,complete,1.0,2.0,Best Fit
+13.478308115727884,arrival,7.0,,Best Fit
+13.557602312911394,arrival,8.0,,Best Fit
+14.604163159454558,arrival,9.0,,Best Fit
+14.604163159454558,start,9.0,2.0,Best Fit
+14.61825042081412,arrival,10.0,,Best Fit
+14.83605514641891,arrival,11.0,,Best Fit
+15.0,server_repair,,0.0,Best Fit
+15.0,start,6.0,0.0,Best Fit
+15.182320616995673,arrival,12.0,,Best Fit
+15.182320616995673,start,12.0,0.0,Best Fit
+15.259699581913654,arrival,13.0,,Best Fit
+15.50601671444597,arrival,14.0,,Best Fit
+15.50601671444597,start,14.0,4.0,Best Fit
+15.536771365211216,arrival,15.0,,Best Fit
+15.555086818689254,arrival,16.0,,Best Fit
+15.618122659115732,arrival,17.0,,Best Fit
+15.798362514189764,arrival,18.0,,Best Fit
+15.880959580137462,arrival,19.0,,Best Fit
+17.11341266422749,complete,3.0,1.0,Best Fit
+17.128345529951087,arrival,20.0,,Best Fit
+17.351921902163408,arrival,21.0,,Best Fit
+19.18989216630787,arrival,22.0,,Best Fit
+19.529158885404787,complete,4.0,3.0,Best Fit
+20.0,scale_up,,6.0,Best Fit
+20.281192962766276,complete,9.0,2.0,Best Fit
+20.41697802952213,arrival,23.0,,Best Fit
+20.610116789210522,complete,0.0,2.0,Best Fit
+20.610116789210522,start,7.0,2.0,Best Fit
+20.610116789210522,start,13.0,1.0,Best Fit
+20.610116789210522,start,15.0,3.0,Best Fit
+20.88037759687765,complete,14.0,4.0,Best Fit
+21.07277418348513,arrival,24.0,,Best Fit
+21.489860889796947,arrival,25.0,,Best Fit
+21.943180579095213,arrival,26.0,,Best Fit
+22.020257726150867,arrival,27.0,,Best Fit
+22.19988998052542,arrival,28.0,,Best Fit
+22.748399696584492,complete,6.0,0.0,Best Fit
+22.748399696584492,start,8.0,0.0,Best Fit
+22.748399696584492,start,18.0,2.0,Best Fit
+22.748399696584492,start,24.0,4.0,Best Fit
+22.88521043212967,arrival,29.0,,Best Fit
+22.93618981761486,complete,5.0,4.0,Best Fit
+22.93618981761486,start,10.0,4.0,Best Fit
+23.0,server_ready,,6.0,Best Fit
+23.0,start,11.0,6.0,Best Fit
+23.0,start,27.0,6.0,Best Fit
+27.024537054626926,complete,10.0,4.0,Best Fit
+27.024537054626926,start,16.0,4.0,Best Fit
+28.0805743293077,complete,27.0,6.0,Best Fit
+28.551068989259285,complete,12.0,0.0,Best Fit
+28.551068989259285,start,26.0,0.0,Best Fit
+30.0,scale_up,,5.0,Best Fit
+30.208336943747423,complete,8.0,0.0,Best Fit
+30.208336943747423,start,19.0,0.0,Best Fit
+30.263271262928114,complete,15.0,3.0,Best Fit
+30.263271262928114,start,17.0,3.0,Best Fit
+30.395800873335837,complete,18.0,2.0,Best Fit
+31.435011140645248,complete,13.0,1.0,Best Fit
+31.435011140645248,start,29.0,1.0,Best Fit
+33.0,server_ready,,5.0,Best Fit
+34.267289079172144,complete,7.0,2.0,Best Fit
+34.267289079172144,start,20.0,2.0,Best Fit
+34.55474402815173,complete,26.0,0.0,Best Fit
+34.97821027910439,complete,11.0,6.0,Best Fit
+34.97821027910439,start,21.0,6.0,Best Fit
+36.15517820586145,complete,24.0,4.0,Best Fit
+39.44894561453577,complete,19.0,0.0,Best Fit
+39.44894561453577,start,22.0,0.0,Best Fit
+40.20452334361923,complete,16.0,4.0,Best Fit
+40.20452334361923,start,23.0,4.0,Best Fit
+40.90622407082407,complete,17.0,3.0,Best Fit
+41.44754844188561,complete,29.0,1.0,Best Fit
+41.78548410948848,complete,21.0,6.0,Best Fit
+41.78548410948848,start,25.0,6.0,Best Fit
+43.16963280386778,complete,20.0,2.0,Best Fit
+43.16963280386778,start,28.0,2.0,Best Fit
+46.82555231879973,complete,22.0,0.0,Best Fit
+50.66212644676932,complete,25.0,6.0,Best Fit
+52.14752152034197,complete,23.0,4.0,Best Fit
+52.712159566884424,complete,28.0,2.0,Best Fit

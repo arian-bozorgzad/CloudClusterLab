@@ -1,0 +1,20 @@
+{
+  "task_count": 300,
+  "server_count": 5,
+  "arrival_rate": 1.0,
+  "seed": 42,
+  "algorithm": "First Fit",
+  "autoscaling": false,
+  "server_configuration": "mixed",
+  "scale_up_threshold": 5,
+  "idle_threshold": 20,
+  "cooldown": 10,
+  "startup_delay": 3,
+  "check_interval": 5.0,
+  "queue_policy": "FCFS",
+  "workload_profile": "normal",
+  "failure_time": null,
+  "failure_server": 0,
+  "repair_delay": 10,
+  "retry_failed": true
+}

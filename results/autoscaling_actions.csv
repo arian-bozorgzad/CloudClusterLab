@@ -1,0 +1,8 @@
+time,action,server_id,mode
+25.0,up,6,ON
+35.0,up,8,ON
+80.0,up,5,ON
+100.0,up,7,ON
+235.0,down,7,ON
+245.0,down,5,ON
+285.0,up,5,ON
