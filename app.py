@@ -3,7 +3,7 @@ from dataclasses import asdict
 import csv
 from io import StringIO
 from pathlib import Path
-from queue_study import read_trace, compare
+from analysis.queue_study import read_trace, compare
 import matplotlib.pyplot as plt
 import streamlit as st
 from simulator import Simulation, SimulationConfig

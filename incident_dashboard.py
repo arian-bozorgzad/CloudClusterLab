@@ -9,7 +9,7 @@ import streamlit as st
 
 from simulator import Simulation
 from simulator.workload import generate_workload
-from queue_study import read_trace
+from analysis.queue_study import read_trace
 from scenario import demo_tasks, load_scenario, save_scenario, validate_replay_size
 
 

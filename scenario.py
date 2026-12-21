@@ -5,7 +5,8 @@ import csv
 import json
 
 from simulator.models import SimulationConfig, Task
-from queue_study import read_trace
+from analysis.queue_study import read_trace
+
 
 MAX_REPLAY_TASKS = 500
 TASK_FIELDS = ('task_id', 'arrival_time', 'cpu', 'ram', 'duration')
