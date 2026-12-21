@@ -1,0 +1,46 @@
+name: Project checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests and simulation checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip check
+
+      - name: Run automated tests
+        run: python -m pytest -q
+
+      - name: Check workload scheduling
+        run: python main.py --tasks 30 --queue-policy Backfill --output /tmp/cloudclusterlab
+
+      - name: Check autoscaling and failure recovery
+        run: python main.py --tasks 30 --workload-profile spike --failure-time 5 --autoscaling --output /tmp/incident
+
+      - name: Check CSV trace replay
+        run: python -m analysis.queue_study --trace examples/long.csv --output /tmp/trace-study
+
+      - name: Check queue policy comparison
+        run: python -m analysis.queue_study --output /tmp/queue-study
