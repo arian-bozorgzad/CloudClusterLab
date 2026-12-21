@@ -1,11 +1,12 @@
 # CloudClusterLab
-
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cloudclusterlab.streamlit.app)
 **Cloud Data Center Simulation and Performance Analysis**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![SimPy](https://img.shields.io/badge/Simulation-SimPy-blue)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![pytest](https://img.shields.io/badge/Testing-pytest-0A9EDC?logo=pytest&logoColor=white)
+
 
 ## Overview
 
