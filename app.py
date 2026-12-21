@@ -144,3 +144,9 @@ if st.button('Replay both queues'):
             st.write('Bypasses', run.bypasses)
     except (ValueError, csv.Error) as error:
         st.error(str(error))
+
+st.divider()
+st.caption(
+    "Developed by Arian Bozorgzad | "
+    "[GitHub Repository](https://github.com/arian-bozorgzad/CloudClusterLab)"
+)
